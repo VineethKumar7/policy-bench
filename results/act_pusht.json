@@ -1,0 +1,12 @@
+{
+  "policy": "outputs/train/act_pusht/checkpoints/last/pretrained_model",
+  "episodes": 50,
+  "success_rate": 10.0,
+  "success_ci95": [
+    4.3,
+    21.4
+  ],
+  "mean_max_coverage": 0.6301458767886277,
+  "seed_start": 100000,
+  "eval_seconds": 74.6
+}

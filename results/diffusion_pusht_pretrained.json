@@ -1,0 +1,12 @@
+{
+  "policy": "lerobot/diffusion_pusht",
+  "episodes": 50,
+  "success_rate": 64.0,
+  "success_ci95": [
+    50.1,
+    75.9
+  ],
+  "mean_max_coverage": 0.913068754443322,
+  "seed_start": 100000,
+  "eval_seconds": 2632.0
+}

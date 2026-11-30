@@ -1,0 +1,5 @@
+# Tested 2026-11-30 on Ubuntu, RTX 3060 Laptop (6 GB), CUDA 12.8 wheels, Python 3.12
+lerobot[pusht,diffusion,training]==0.7.0
+torch==2.11.0
+torchvision==0.26.0
+imageio
